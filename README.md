@@ -1,36 +1,88 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<div align="center">
 
-## Getting Started
+# 🎨 Art Portfolio
 
-First, run the development server:
+**Portfólio de arte — em construção.**
+
+![Status](https://img.shields.io/badge/status-em_construção-orange?style=for-the-badge)
+![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![React](https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript_5-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_4-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+
+</div>
+
+---
+
+## 📖 Status
+
+Este repositório está no **estágio inicial**: o projeto Next.js está configurado com TypeScript e Tailwind 4, mas a página inicial ainda é um placeholder. Não há galeria, rotas de obra ou conteúdo implementado.
+
+O ambiente já está pronto para receber o conteúdo — é só começar a construir a partir de `app/page.tsx`.
+
+## 🗺️ Roadmap
+
+- [ ] Estrutura de dados das obras (título, ano, técnica, dimensões, imagem)
+- [ ] Grade da galeria com layout responsivo
+- [ ] Página individual por obra
+- [ ] Modo claro/escuro (a base já está em `page.tsx` com `dark:`)
+- [ ] Otimização de imagens com `next/image`
+- [ ] Metadata e Open Graph para compartilhamento
+
+## 🛠️ Stack
+
+| Tecnologia | Versão | Uso |
+| ---------- | ------ | --- |
+| [Next.js](https://nextjs.org/) | 16 | Framework React (App Router) |
+| [React](https://react.dev/) | 19 | Biblioteca de UI |
+| [TypeScript](https://www.typescriptlang.org/) | 5 | Tipagem estática |
+| [Tailwind CSS](https://tailwindcss.com/) | 4 | Estilização utilitária |
+
+## 🚀 Como rodar localmente
+
+### Pré-requisitos
+
+- [Node.js](https://nodejs.org/) 18 ou superior
+- npm, yarn, pnpm ou bun
+
+### Instalação e execução
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/Jlvieira0909/art-portfolio.git
+cd art-portfolio
+npm install
+
+npm run dev      # desenvolvimento
+npm run build    # build de produção
+npm run start    # servir o build
+npm run lint     # ESLint
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abra [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📁 Estrutura
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+art-portfolio/
+├── app/
+│   ├── page.tsx        # placeholder
+│   ├── layout.tsx
+│   └── globals.css
+├── next.config.ts
+└── tsconfig.json
+```
 
-## Learn More
+## 🧩 Projetos relacionados
 
-To learn more about Next.js, take a look at the following resources:
+Enquanto este não fica pronto, o trabalho visual está em:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- [**thegallery**](https://github.com/Jlvieira0909/thegallery) — galeria de arte digital em formato de parede de museu
+- [**portfolio**](https://github.com/Jlvieira0909/portfolio) — portfólio principal, com interface de sistema operacional
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+<div align="center">
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Feito com ❤️ por [João Luiz Vieira](https://github.com/Jlvieira0909)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+</div>
